@@ -1,0 +1,1290 @@
+{
+    "pla_basic_bambu": [
+        {
+            "COLOR_NAME": "white",
+            "RGB_HEX": "#FFFFFF",
+            "R": 255,
+            "G": 255,
+            "B": 255,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u767d\u8272"
+        },
+        {
+            "COLOR_NAME": "apricot",
+            "RGB_HEX": "#F7E6DE",
+            "R": 247,
+            "G": 230,
+            "B": 222,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u674f\u8272"
+        },
+        {
+            "COLOR_NAME": "gold",
+            "RGB_HEX": "#E4BD68",
+            "R": 228,
+            "G": 189,
+            "B": 104,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u91d1\u8272"
+        },
+        {
+            "COLOR_NAME": "silver",
+            "RGB_HEX": "#A6A9AA",
+            "R": 166,
+            "G": 169,
+            "B": 170,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u94f6\u8272"
+        },
+        {
+            "COLOR_NAME": "gray",
+            "RGB_HEX": "#8E9089",
+            "R": 142,
+            "G": 144,
+            "B": 137,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u7070\u8272"
+        },
+        {
+            "COLOR_NAME": "bronze",
+            "RGB_HEX": "#847D48",
+            "R": 132,
+            "G": 125,
+            "B": 72,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u9752\u94dc\u8272"
+        },
+        {
+            "COLOR_NAME": "brown",
+            "RGB_HEX": "#9D432C",
+            "R": 157,
+            "G": 67,
+            "B": 44,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u68d5\u8272"
+        },
+        {
+            "COLOR_NAME": "red",
+            "RGB_HEX": "#C12E1F",
+            "R": 193,
+            "G": 46,
+            "B": 31,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u7ea2\u8272"
+        },
+        {
+            "COLOR_NAME": "magenta",
+            "RGB_HEX": "#EC008C",
+            "R": 236,
+            "G": 0,
+            "B": 140,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u54c1\u7ea2\u8272"
+        },
+        {
+            "COLOR_NAME": "pink",
+            "RGB_HEX": "#F55A74",
+            "R": 245,
+            "G": 90,
+            "B": 116,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u7c89\u8272"
+        },
+        {
+            "COLOR_NAME": "orange",
+            "RGB_HEX": "#FF6A13",
+            "R": 255,
+            "G": 106,
+            "B": 19,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6a59\u8272"
+        },
+        {
+            "COLOR_NAME": "yellow",
+            "RGB_HEX": "#F4EE2A",
+            "R": 244,
+            "G": 238,
+            "B": 42,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u9ec4\u8272"
+        },
+        {
+            "COLOR_NAME": "bambu_green",
+            "RGB_HEX": "#00AE42",
+            "R": 0,
+            "G": 174,
+            "B": 66,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u62d3\u7af9\u7eff"
+        },
+        {
+            "COLOR_NAME": "dark_green",
+            "RGB_HEX": "#164B35",
+            "R": 22,
+            "G": 75,
+            "B": 53,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u58a8\u7eff\u8272"
+        },
+        {
+            "COLOR_NAME": "cyan",
+            "RGB_HEX": "#0086D6",
+            "R": 0,
+            "G": 134,
+            "B": 214,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u9752\u8272"
+        },
+        {
+            "COLOR_NAME": "dark_blue",
+            "RGB_HEX": "#0A2989",
+            "R": 10,
+            "G": 41,
+            "B": 137,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6df1\u84dd\u8272"
+        },
+        {
+            "COLOR_NAME": "blue_purple",
+            "RGB_HEX": "#5E43B7",
+            "R": 94,
+            "G": 67,
+            "B": 183,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u84dd\u7d2b\u8272"
+        },
+        {
+            "COLOR_NAME": "gray_blue",
+            "RGB_HEX": "#5B6579",
+            "R": 91,
+            "G": 101,
+            "B": 121,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u7070\u84dd\u8272"
+        },
+        {
+            "COLOR_NAME": "black",
+            "RGB_HEX": "#000000",
+            "R": 0,
+            "G": 0,
+            "B": 0,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u9ed1\u8272"
+        },
+        {
+            "COLOR_NAME": "light_gray",
+            "RGB_HEX": "#D1D3D5",
+            "R": 209,
+            "G": 211,
+            "B": 213,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6d45\u7070\u8272"
+        },
+        {
+            "COLOR_NAME": "warm_yellow",
+            "RGB_HEX": "#FEC600",
+            "R": 254,
+            "G": 198,
+            "B": 0,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6696\u9ec4\u8272"
+        },
+        {
+            "COLOR_NAME": "apple_green",
+            "RGB_HEX": "#BECF00",
+            "R": 190,
+            "G": 207,
+            "B": 0,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u82f9\u679c\u7eff\u8272"
+        },
+        {
+            "COLOR_NAME": "pumpkin_orange",
+            "RGB_HEX": "#FF9016",
+            "R": 255,
+            "G": 144,
+            "B": 22,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u5357\u74dc\u6a59\u8272"
+        },
+        {
+            "COLOR_NAME": "peach_red",
+            "RGB_HEX": "#F5547C",
+            "R": 245,
+            "G": 84,
+            "B": 124,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6843\u7ea2\u8272"
+        },
+        {
+            "COLOR_NAME": "turquoise_green",
+            "RGB_HEX": "#00B1B7",
+            "R": 0,
+            "G": 177,
+            "B": 183,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u677e\u77f3\u7eff\u8272"
+        },
+        {
+            "COLOR_NAME": "cobalt_blue",
+            "RGB_HEX": "#0056B8",
+            "R": 0,
+            "G": 86,
+            "B": 184,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u94b4\u84dd\u8272"
+        },
+        {
+            "COLOR_NAME": "dark_gray",
+            "RGB_HEX": "#545454",
+            "R": 84,
+            "G": 84,
+            "B": 84,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6df1\u7070\u8272"
+        },
+        {
+            "COLOR_NAME": "cocoa_brown",
+            "RGB_HEX": "#6F5034",
+            "R": 111,
+            "G": 80,
+            "B": 52,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u53ef\u53ef\u68d5\u8272"
+        },
+        {
+            "COLOR_NAME": "carmine_red",
+            "RGB_HEX": "#9D2235",
+            "R": 157,
+            "G": 34,
+            "B": 53,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u80ed\u8102\u7ea2\u8272"
+        },
+        {
+            "COLOR_NAME": "dark_purple",
+            "RGB_HEX": "#482960",
+            "R": 72,
+            "G": 41,
+            "B": 96,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u7ec0\u7d2b\u8272"
+        }
+    ],
+    "pla_matte_bambu": [
+        {
+            "COLOR_NAME": "Ivory_white",
+            "RGB_HEX": "#FFFFFF",
+            "R": 255,
+            "G": 255,
+            "B": 255,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u8c61\u7259\u767d"
+        },
+        {
+            "COLOR_NAME": "bone_white",
+            "RGB_HEX": "#CBC6B8",
+            "R": 203,
+            "G": 198,
+            "B": 184,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u9aa8\u767d\u8272"
+        },
+        {
+            "COLOR_NAME": "latte_brown",
+            "RGB_HEX": "#D3B7A7",
+            "R": 211,
+            "G": 183,
+            "B": 167,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u62ff\u94c1\u8910"
+        },
+        {
+            "COLOR_NAME": "rock_gray",
+            "RGB_HEX": "#9B9EA0",
+            "R": 155,
+            "G": 158,
+            "B": 160,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u5ca9\u77f3\u7070"
+        },
+        {
+            "COLOR_NAME": "gun_gray",
+            "RGB_HEX": "#757575",
+            "R": 117,
+            "G": 117,
+            "B": 117,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u67aa\u7070\u8272"
+        },
+        {
+            "COLOR_NAME": "lilac_purple",
+            "RGB_HEX": "#AE96D4",
+            "R": 174,
+            "G": 150,
+            "B": 212,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u4e01\u9999\u7d2b"
+        },
+        {
+            "COLOR_NAME": "cherry_blossom_pink",
+            "RGB_HEX": "#E8AFCF",
+            "R": 232,
+            "G": 175,
+            "B": 207,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6a31\u82b1\u7c89"
+        },
+        {
+            "COLOR_NAME": "lemon_yellow",
+            "RGB_HEX": "#F7D959",
+            "R": 247,
+            "G": 217,
+            "B": 89,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u67e0\u6aac\u9ec4"
+        },
+        {
+            "COLOR_NAME": "desert_yellow",
+            "RGB_HEX": "#E8DBB7",
+            "R": 232,
+            "G": 219,
+            "B": 183,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6c99\u6f20\u9ec4"
+        },
+        {
+            "COLOR_NAME": "orange_brown",
+            "RGB_HEX": "#F99963",
+            "R": 249,
+            "G": 153,
+            "B": 99,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6a58\u6a59\u8272"
+        },
+        {
+            "COLOR_NAME": "scarlet_red",
+            "RGB_HEX": "#DE4343",
+            "R": 222,
+            "G": 67,
+            "B": 67,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u7329\u7ea2\u8272"
+        },
+        {
+            "COLOR_NAME": "midnight_red",
+            "RGB_HEX": "#BB3D43",
+            "R": 187,
+            "G": 61,
+            "B": 67,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6697\u591c\u7ea2"
+        },
+        {
+            "COLOR_NAME": "berry_purple",
+            "RGB_HEX": "#950051",
+            "R": 149,
+            "G": 0,
+            "B": 81,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u8393\u679c\u7d2b"
+        },
+        {
+            "COLOR_NAME": "brick_red",
+            "RGB_HEX": "#B15533",
+            "R": 177,
+            "G": 85,
+            "B": 51,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u7816\u7ea2\u8272"
+        },
+        {
+            "COLOR_NAME": "dark_brown",
+            "RGB_HEX": "#4D3324",
+            "R": 77,
+            "G": 51,
+            "B": 36,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6df1\u68d5\u8272"
+        },
+        {
+            "COLOR_NAME": "midnight_brown",
+            "RGB_HEX": "#7D6556",
+            "R": 125,
+            "G": 101,
+            "B": 86,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6697\u591c\u68d5"
+        },
+        {
+            "COLOR_NAME": "sand_brown",
+            "RGB_HEX": "#AE835B",
+            "R": 174,
+            "G": 131,
+            "B": 91,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6c99\u68d5\u8272"
+        },
+        {
+            "COLOR_NAME": "midnight_green",
+            "RGB_HEX": "#68724D",
+            "R": 104,
+            "G": 114,
+            "B": 77,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6697\u591c\u7eff"
+        },
+        {
+            "COLOR_NAME": "grass_green",
+            "RGB_HEX": "#61C680",
+            "R": 97,
+            "G": 198,
+            "B": 128,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u8349\u7eff\u8272"
+        },
+        {
+            "COLOR_NAME": "fruit_green",
+            "RGB_HEX": "#C2E189",
+            "R": 194,
+            "G": 225,
+            "B": 137,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u679c\u7eff\u8272"
+        },
+        {
+            "COLOR_NAME": "ice_blue",
+            "RGB_HEX": "#A3D8E1",
+            "R": 163,
+            "G": 216,
+            "B": 225,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u51b0\u84dd\u8272"
+        },
+        {
+            "COLOR_NAME": "sky_blue",
+            "RGB_HEX": "#56B7E6",
+            "R": 86,
+            "G": 183,
+            "B": 230,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u5929\u84dd\u8272"
+        },
+        {
+            "COLOR_NAME": "sea_blue",
+            "RGB_HEX": "#0078BF",
+            "R": 0,
+            "G": 120,
+            "B": 191,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6d77\u84dd\u8272"
+        },
+        {
+            "COLOR_NAME": "midnight_blue",
+            "RGB_HEX": "#042F56",
+            "R": 4,
+            "G": 47,
+            "B": 86,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6697\u591c\u84dd"
+        },
+        {
+            "COLOR_NAME": "charcoal_black",
+            "RGB_HEX": "#000000",
+            "R": 0,
+            "G": 0,
+            "B": 0,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u70ad\u9ed1\u8272"
+        }
+    ],
+    "pla_metal_bambu": [
+        {
+            "COLOR_NAME": "champagne_gold",
+            "RGB_HEX": "#B39B84",
+            "R": 179,
+            "G": 155,
+            "B": 132,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u9999\u69df\u91d1"
+        },
+        {
+            "COLOR_NAME": "coffee_gold",
+            "RGB_HEX": "#AA6443",
+            "R": 170,
+            "G": 100,
+            "B": 67,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u5496\u5561\u91d1"
+        },
+        {
+            "COLOR_NAME": "aurora_green",
+            "RGB_HEX": "#1D7C6A",
+            "R": 29,
+            "G": 124,
+            "B": 106,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6781\u5149\u7eff"
+        },
+        {
+            "COLOR_NAME": "elegant_blue",
+            "RGB_HEX": "#39699E",
+            "R": 57,
+            "G": 105,
+            "B": 158,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u5178\u96c5\u84dd"
+        },
+        {
+            "COLOR_NAME": "deep_space_gray",
+            "RGB_HEX": "#43403D",
+            "R": 67,
+            "G": 64,
+            "B": 61,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6df1\u7a7a\u7070"
+        }
+    ],
+    "pla_trans_bambu": [
+        {
+            "COLOR_NAME": "blue_green",
+            "RGB_HEX": "#009FAE",
+            "R": 0,
+            "G": 159,
+            "B": 174,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u84dd\u7eff"
+        },
+        {
+            "COLOR_NAME": "trans_blue",
+            "RGB_HEX": "#0047BB",
+            "R": 0,
+            "G": 71,
+            "B": 187,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u900f\u660e\u84dd"
+        },
+        {
+            "COLOR_NAME": "trans_purple",
+            "RGB_HEX": "#8344B0",
+            "R": 131,
+            "G": 68,
+            "B": 176,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u900f\u660e\u7d2b"
+        },
+        {
+            "COLOR_NAME": "trans_orange",
+            "RGB_HEX": "#F74E02",
+            "R": 247,
+            "G": 78,
+            "B": 2,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u900f\u660e\u6a59"
+        },
+        {
+            "COLOR_NAME": "trans_red",
+            "RGB_HEX": "#B50011",
+            "R": 181,
+            "G": 0,
+            "B": 17,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u900f\u660e\u7ea2"
+        },
+        {
+            "COLOR_NAME": "light_cyan_jade",
+            "RGB_HEX": "#96D8AF",
+            "R": 150,
+            "G": 216,
+            "B": 175,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6d45\u9752\u7389"
+        },
+        {
+            "COLOR_NAME": "citrine",
+            "RGB_HEX": "#F5DBAB",
+            "R": 245,
+            "G": 219,
+            "B": 171,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u9ec4\u6c34\u6676"
+        },
+        {
+            "COLOR_NAME": "jelly_pink",
+            "RGB_HEX": "#F5B6CD",
+            "R": 245,
+            "G": 182,
+            "B": 205,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u679c\u51bb\u7c89"
+        },
+        {
+            "COLOR_NAME": "frozen_blue",
+            "RGB_HEX": "#B8CDE9",
+            "R": 184,
+            "G": 205,
+            "B": 233,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u51b0\u51bb\u84dd"
+        },
+        {
+            "COLOR_NAME": "violet",
+            "RGB_HEX": "#B8ACD6",
+            "R": 184,
+            "G": 172,
+            "B": 214,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u7d2b\u7f57\u5170"
+        }
+    ],
+    "pla_lite_bambu": [
+        {
+            "COLOR_NAME": "white",
+            "RGB_HEX": "#FFFFFF",
+            "R": 255,
+            "G": 255,
+            "B": 255,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u767d\u8272",
+            "Unnamed: 7": NaN
+        },
+        {
+            "COLOR_NAME": "gray_lite",
+            "RGB_HEX": "#999D9D",
+            "R": 153,
+            "G": 157,
+            "B": 157,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u7070\u8272",
+            "Unnamed: 7": 16101.0
+        },
+        {
+            "COLOR_NAME": "sky_blue_lite",
+            "RGB_HEX": "#4DAFDA",
+            "R": 77,
+            "G": 175,
+            "B": 218,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u5929\u84dd\u8272",
+            "Unnamed: 7": NaN
+        },
+        {
+            "COLOR_NAME": "yellow_lite",
+            "RGB_HEX": "#EFE255",
+            "R": 239,
+            "G": 226,
+            "B": 85,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u9ec4\u8272",
+            "Unnamed: 7": NaN
+        },
+        {
+            "COLOR_NAME": "red_lite",
+            "RGB_HEX": "#C6001A",
+            "R": 198,
+            "G": 0,
+            "B": 26,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u7ea2\u8272",
+            "Unnamed: 7": NaN
+        },
+        {
+            "COLOR_NAME": "black",
+            "RGB_HEX": "#000000",
+            "R": 0,
+            "G": 0,
+            "B": 0,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u9ed1\u8272",
+            "Unnamed: 7": NaN
+        }
+    ],
+    "mls_pla_basic": [
+        {
+            "COLOR_NAME": "white",
+            "RGB_HEX": "#FFFFFF",
+            "R": 255,
+            "G": 255,
+            "B": 255,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u767d\u8272"
+        },
+        {
+            "COLOR_NAME": "apricot",
+            "RGB_HEX": "#F7E6DE",
+            "R": 247,
+            "G": 230,
+            "B": 222,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u674f\u8272"
+        },
+        {
+            "COLOR_NAME": "gold",
+            "RGB_HEX": "#E4BD68",
+            "R": 228,
+            "G": 189,
+            "B": 104,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u91d1\u8272"
+        },
+        {
+            "COLOR_NAME": "red",
+            "RGB_HEX": "#C12E1F",
+            "R": 193,
+            "G": 46,
+            "B": 31,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u7ea2\u8272"
+        },
+        {
+            "COLOR_NAME": "magenta",
+            "RGB_HEX": "#EC008C",
+            "R": 236,
+            "G": 0,
+            "B": 140,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u54c1\u7ea2\u8272"
+        },
+        {
+            "COLOR_NAME": "pink",
+            "RGB_HEX": "#F55A74",
+            "R": 245,
+            "G": 90,
+            "B": 116,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u7c89\u8272"
+        },
+        {
+            "COLOR_NAME": "orange",
+            "RGB_HEX": "#FF6A13",
+            "R": 255,
+            "G": 106,
+            "B": 19,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6a59\u8272"
+        },
+        {
+            "COLOR_NAME": "yellow",
+            "RGB_HEX": "#F4EE2A",
+            "R": 244,
+            "G": 238,
+            "B": 42,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u9ec4\u8272"
+        },
+        {
+            "COLOR_NAME": "bambu_green",
+            "RGB_HEX": "#00AE42",
+            "R": 0,
+            "G": 174,
+            "B": 66,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u62d3\u7af9\u7eff"
+        },
+        {
+            "COLOR_NAME": "dark_green",
+            "RGB_HEX": "#164B35",
+            "R": 22,
+            "G": 75,
+            "B": 53,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u58a8\u7eff\u8272"
+        },
+        {
+            "COLOR_NAME": "cyan",
+            "RGB_HEX": "#0086D6",
+            "R": 0,
+            "G": 134,
+            "B": 214,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u9752\u8272"
+        },
+        {
+            "COLOR_NAME": "dark_blue",
+            "RGB_HEX": "#0A2989",
+            "R": 10,
+            "G": 41,
+            "B": 137,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6df1\u84dd\u8272"
+        },
+        {
+            "COLOR_NAME": "blue_purple",
+            "RGB_HEX": "#5E43B7",
+            "R": 94,
+            "G": 67,
+            "B": 183,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u84dd\u7d2b\u8272"
+        },
+        {
+            "COLOR_NAME": "black",
+            "RGB_HEX": "#000000",
+            "R": 0,
+            "G": 0,
+            "B": 0,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u9ed1\u8272"
+        },
+        {
+            "COLOR_NAME": "warm_yellow",
+            "RGB_HEX": "#FEC600",
+            "R": 254,
+            "G": 198,
+            "B": 0,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6696\u9ec4\u8272"
+        },
+        {
+            "COLOR_NAME": "apple_green",
+            "RGB_HEX": "#BECF00",
+            "R": 190,
+            "G": 207,
+            "B": 0,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u82f9\u679c\u7eff\u8272"
+        },
+        {
+            "COLOR_NAME": "pumpkin_orange",
+            "RGB_HEX": "#FF9016",
+            "R": 255,
+            "G": 144,
+            "B": 22,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u5357\u74dc\u6a59\u8272"
+        },
+        {
+            "COLOR_NAME": "peach_red",
+            "RGB_HEX": "#F5547C",
+            "R": 245,
+            "G": 84,
+            "B": 124,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6843\u7ea2\u8272"
+        },
+        {
+            "COLOR_NAME": "turquoise_green",
+            "RGB_HEX": "#00B1B7",
+            "R": 0,
+            "G": 177,
+            "B": 183,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u677e\u77f3\u7eff\u8272"
+        },
+        {
+            "COLOR_NAME": "cobalt_blue",
+            "RGB_HEX": "#0056B8",
+            "R": 0,
+            "G": 86,
+            "B": 184,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u94b4\u84dd\u8272"
+        },
+        {
+            "COLOR_NAME": "carmine_red",
+            "RGB_HEX": "#9D2235",
+            "R": 157,
+            "G": 34,
+            "B": 53,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u80ed\u8102\u7ea2\u8272"
+        }
+    ],
+    "temple_nonconvex": [
+        {
+            "COLOR_NAME": "midnight_blue",
+            "RGB_HEX": "#042F56",
+            "R": 4,
+            "G": 47,
+            "B": 86,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6697\u591c\u84dd"
+        },
+        {
+            "COLOR_NAME": "blue_green",
+            "RGB_HEX": "#009FAE",
+            "R": 0,
+            "G": 159,
+            "B": 174,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u84dd\u7eff"
+        },
+        {
+            "COLOR_NAME": "trans_orange",
+            "RGB_HEX": "#F74E02",
+            "R": 247,
+            "G": 78,
+            "B": 2,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u900f\u660e\u6a59"
+        },
+        {
+            "COLOR_NAME": "charcoal_black",
+            "RGB_HEX": "#000000",
+            "R": 0,
+            "G": 0,
+            "B": 0,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u70ad\u9ed1\u8272"
+        },
+        {
+            "COLOR_NAME": "trans_blue",
+            "RGB_HEX": "#0047BB",
+            "R": 0,
+            "G": 71,
+            "B": 187,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u900f\u660e\u84dd"
+        }
+    ],
+    "temple_convex": [
+        {
+            "COLOR_NAME": "citrine",
+            "RGB_HEX": "#F5DBAB",
+            "R": 245,
+            "G": 219,
+            "B": 171,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u9ec4\u6c34\u6676"
+        },
+        {
+            "COLOR_NAME": "midnight_blue",
+            "RGB_HEX": "#042F56",
+            "R": 4,
+            "G": 47,
+            "B": 86,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6697\u591c\u84dd"
+        },
+        {
+            "COLOR_NAME": "trans_blue",
+            "RGB_HEX": "#0047BB",
+            "R": 0,
+            "G": 71,
+            "B": 187,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u900f\u660e\u84dd"
+        },
+        {
+            "COLOR_NAME": "lemon_yellow",
+            "RGB_HEX": "#F7D959",
+            "R": 247,
+            "G": 217,
+            "B": 89,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u67e0\u6aac\u9ec4"
+        },
+        {
+            "COLOR_NAME": "trans_red",
+            "RGB_HEX": "#B50011",
+            "R": 181,
+            "G": 0,
+            "B": 17,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u900f\u660e\u7ea2"
+        },
+        {
+            "COLOR_NAME": "charcoal_black",
+            "RGB_HEX": "#000000",
+            "R": 0,
+            "G": 0,
+            "B": 0,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u70ad\u9ed1\u8272"
+        }
+    ],
+    "petg_basic_bambu": [
+        {
+            "COLOR_NAME": "white",
+            "RGB_HEX": "#FFFFFF",
+            "R": 255,
+            "G": 255,
+            "B": 255,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u767d\u8272"
+        },
+        {
+            "COLOR_NAME": "transparent",
+            "RGB_HEX": "/",
+            "R": "/",
+            "G": "/",
+            "B": "/",
+            "SHOW": "/",
+            "COLOR_CHN": "\u900f\u660e\u8272"
+        },
+        {
+            "COLOR_NAME": "natural_color",
+            "RGB_HEX": "#F9F7F2",
+            "R": 249,
+            "G": 247,
+            "B": 242,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u81ea\u7136\u8272"
+        },
+        {
+            "COLOR_NAME": "gray",
+            "RGB_HEX": "#9EA2A2",
+            "R": 158,
+            "G": 162,
+            "B": 162,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u7070\u8272"
+        },
+        {
+            "COLOR_NAME": "blue_gray",
+            "RGB_HEX": "#688197",
+            "R": 104,
+            "G": 129,
+            "B": 151,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u84dd\u7070\u8272"
+        },
+        {
+            "COLOR_NAME": "gold",
+            "RGB_HEX": "#B28B33",
+            "R": 178,
+            "G": 139,
+            "B": 51,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u91d1\u8272"
+        },
+        {
+            "COLOR_NAME": "red",
+            "RGB_HEX": "#D6001C",
+            "R": 214,
+            "G": 0,
+            "B": 28,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u7ea2\u8272"
+        },
+        {
+            "COLOR_NAME": "orange",
+            "RGB_HEX": "#FF671F",
+            "R": 255,
+            "G": 103,
+            "B": 31,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6a59\u8272"
+        },
+        {
+            "COLOR_NAME": "yellow",
+            "RGB_HEX": "#FCE300",
+            "R": 252,
+            "G": 227,
+            "B": 0,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u9ec4\u8272"
+        },
+        {
+            "COLOR_NAME": "lemon_green",
+            "RGB_HEX": "#7CD82B",
+            "R": 124,
+            "G": 216,
+            "B": 43,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u67e0\u6aac\u7eff"
+        },
+        {
+            "COLOR_NAME": "green",
+            "RGB_HEX": "#009639",
+            "R": 0,
+            "G": 150,
+            "B": 57,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u7eff\u8272"
+        },
+        {
+            "COLOR_NAME": "lake_blue",
+            "RGB_HEX": "#0069B1",
+            "R": 0,
+            "G": 105,
+            "B": 177,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6e56\u84dd\u8272"
+        },
+        {
+            "COLOR_NAME": "blue",
+            "RGB_HEX": "#001489",
+            "R": 0,
+            "G": 20,
+            "B": 137,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u84dd\u8272"
+        },
+        {
+            "COLOR_NAME": "purple",
+            "RGB_HEX": "#9E007E",
+            "R": 158,
+            "G": 0,
+            "B": 126,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u7d2b\u8272"
+        },
+        {
+            "COLOR_NAME": "black",
+            "RGB_HEX": "#000000",
+            "R": 0,
+            "G": 0,
+            "B": 0,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u9ed1\u8272"
+        }
+    ],
+    "abs_bambu": [
+        {
+            "COLOR_NAME": "white",
+            "RGB_HEX": "#FFFFFF",
+            "R": 255,
+            "G": 255,
+            "B": 255,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u767d\u8272"
+        },
+        {
+            "COLOR_NAME": "silver",
+            "RGB_HEX": "#87909A",
+            "R": 135,
+            "G": 144,
+            "B": 154,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u94f6\u8272"
+        },
+        {
+            "COLOR_NAME": "red",
+            "RGB_HEX": "#D32941",
+            "R": 211,
+            "G": 41,
+            "B": 65,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u7ea2\u8272"
+        },
+        {
+            "COLOR_NAME": "orange",
+            "RGB_HEX": "#FF6A13",
+            "R": 255,
+            "G": 106,
+            "B": 19,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6a59\u8272"
+        },
+        {
+            "COLOR_NAME": "yellow",
+            "RGB_HEX": "#FCE900",
+            "R": 252,
+            "G": 233,
+            "B": 0,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u9ec4\u8272"
+        },
+        {
+            "COLOR_NAME": "mint_green",
+            "RGB_HEX": "#7AE1BF",
+            "R": 122,
+            "G": 225,
+            "B": 191,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u8584\u8377\u7eff\u8272"
+        },
+        {
+            "COLOR_NAME": "bambu_green",
+            "RGB_HEX": "#00AE42",
+            "R": 0,
+            "G": 174,
+            "B": 66,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u62d3\u7af9\u7eff"
+        },
+        {
+            "COLOR_NAME": "blue",
+            "RGB_HEX": "#0A2CA5",
+            "R": 10,
+            "G": 44,
+            "B": 165,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u84dd\u8272"
+        },
+        {
+            "COLOR_NAME": "purple",
+            "RGB_HEX": "#AF1685",
+            "R": 175,
+            "G": 22,
+            "B": 133,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u7d2b\u8272"
+        },
+        {
+            "COLOR_NAME": "black",
+            "RGB_HEX": "#000000",
+            "R": 0,
+            "G": 0,
+            "B": 0,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u9ed1\u8272"
+        },
+        {
+            "COLOR_NAME": "khaki",
+            "RGB_HEX": "#DFD1A7",
+            "R": 223,
+            "G": 209,
+            "B": 167,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u5361\u5176\u8272"
+        },
+        {
+            "COLOR_NAME": "orange_yellow",
+            "RGB_HEX": "#FFC72C",
+            "R": 255,
+            "G": 199,
+            "B": 44,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6a58\u9ec4\u8272"
+        },
+        {
+            "COLOR_NAME": "olive_green",
+            "RGB_HEX": "#789D4A",
+            "R": 120,
+            "G": 157,
+            "B": 74,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u6a44\u6984\u7eff"
+        },
+        {
+            "COLOR_NAME": "sky_blue",
+            "RGB_HEX": "#489FDF",
+            "R": 72,
+            "G": 159,
+            "B": 223,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u5929\u84dd\u8272"
+        },
+        {
+            "COLOR_NAME": "lavender_purple",
+            "RGB_HEX": "#7248BD",
+            "R": 114,
+            "G": 72,
+            "B": 189,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u85b0\u8863\u8349\u7d2b"
+        },
+        {
+            "COLOR_NAME": "navy_blue",
+            "RGB_HEX": "#0C2340",
+            "R": 12,
+            "G": 35,
+            "B": 64,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u85cf\u9752\u8272"
+        }
+    ],
+    "Others": [
+        {
+            "COLOR_NAME": "skin",
+            "RGB_HEX": "#F8D8C3",
+            "R": 255,
+            "G": 255,
+            "B": 255,
+            "SHOW": NaN,
+            "COLOR_CHN": "\u80a4\u8272"
+        }
+    ]
+}

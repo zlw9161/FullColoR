@@ -4,6 +4,7 @@
 ##------------------------------------------------------------------------------------------------
 ## powered by Magic Leon Studio
 ## created time: 2025/05/20
+## update time: 2025/06/22
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.image import imread
@@ -16,6 +17,7 @@ from trimesh import load_mesh, Trimesh
 import trimesh.visual
 from trimesh.visual import texture, ColorVisuals
 from trimesh.visual.material import SimpleMaterial
+from img_utils.img_asym_down import asymmetric_downsampling
 
 def read_image(image_path):
     """Read an image file and return the image data"""
@@ -304,6 +306,14 @@ def read_config(config_path):
     if 'Options' in config:
         settings['show_uv_mapping'] = config['Options'].getboolean('show_uv_mapping', False)
     
+    if 'Params4CR' in config:    
+        settings['img_asym_down'] = config['Params4CR'].getboolean('img_asym_down')
+        settings['num_blocks'] = config['Params4CR'].getint('num_blocks')
+        settings['max_angle'] = config['Params4CR'].getint('max_angle')
+        settings['use_gpu'] = config['Params4CR'].getboolean('use_gpu', True)
+        settings['display'] = config['Params4CR'].getboolean('display', False)
+
+    
     required_params = ['image_path', 'stl_path', 'output_path']
     for param in required_params:
         if param not in settings or not settings[param]:
@@ -357,7 +367,18 @@ def main():
         settings = read_config(args.config)
         
         # Read image
-        image = read_image(settings['image_path'])
+        if settings['img_asym_down']:
+            print("=== Starting Image Asymemetric Downsampling for Curv Relief ===")
+            print(settings)
+            res = asymmetric_downsampling(settings['image_path'], 
+                                          settings['num_blocks'],
+                                          settings['max_angle'],
+                                          settings['use_gpu'],
+                                          settings['display'])
+            image = read_image(settings['image_path'].split('.')[0] + '_down.' + settings['image_path'].split('.')[1])
+        else:
+            image = read_image(settings['image_path'])
+        
         if image is None:
             return
         

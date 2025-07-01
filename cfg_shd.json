@@ -1,8 +1,8 @@
 {
-    "obj_path": "C:/Users/lwzha/Desktop/ods_exp/exp_wy_red/wy_red_ods_txt.obj",
-    "mtl_path": "C:/Users/lwzha/Desktop/ods_exp/exp_wy_red/wy_red_ods_txt.mtl",
-    "texture_path": "C:/Users/lwzha/Desktop/ods_exp/exp_wy_red/wy_red_ods_txt.jpg",
-    "output_path": "C:/Users/lwzha/Desktop/ods_exp/exp_wy_red/wy_red_ods_shd.obj",
+    "obj_path": "c:/Users/lwzha/Desktop/WorkSpace/Projects/MagicLeon/Proj_Docs/KSPlan/relief_test/temple_v2/temple_nonconvex_v2_nb64_txt.obj",
+    "mtl_path": "c:/Users/lwzha/Desktop/WorkSpace/Projects/MagicLeon/Proj_Docs/KSPlan/relief_test/temple_v2/temple_nonconvex_v2_nb64_txt.mtl",
+    "texture_path": "c:/Users/lwzha/Desktop/WorkSpace/Projects/MagicLeon/Proj_Docs/KSPlan/relief_test/temple_v2/temple_nonconvex_v2_nb64_txt.jpg",
+    "output_path": "c:/Users/lwzha/Desktop/WorkSpace/Projects/MagicLeon/Proj_Docs/KSPlan/relief_test/temple_v2/temple_nonconvex_v2_nb64_shd.obj",
     "use_mtl": false,
     "material_name": "mls_rlf_material",
     "specular_exponent": 90.0,
