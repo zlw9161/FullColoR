@@ -184,6 +184,38 @@ def calculate_uv_coordinates(vertices):
     print(f"UV coordinates calculated: {len(u)} values")
     return u, v
 
+def calculate_uv_coordinates_xyz(vertices):
+    """Calculate UV coordinates with STL X axis corresponding to image width and Y axis to image height"""
+    if len(vertices) == 0:
+        print("Error: No vertices to calculate UV coordinates for")
+        return np.array([]), np.array([])
+    
+    # using axis X as U coordinate (image width)
+    # Using axis Y as V coordinate (image height)
+    min_coords = np.min(vertices, axis=0)
+    max_coords = np.max(vertices, axis=0)
+    
+    width = max_coords[0] - min_coords[0]  # range of axis X 
+    height = max_coords[1] - min_coords[1]  # range of axis Y
+    
+    if width == 0:
+        width = 1e-10
+    if height == 0:
+        height = 1e-10
+    
+    # horizontal flipping
+    # u = 1.0 - (vertices[:, 0] - min_coords[0]) / width
+    u = (vertices[:, 0] - min_coords[0]) / width
+    
+    # vertical mirroring
+    v = (vertices[:, 1] - min_coords[1]) / height
+    
+    u = np.clip(u, 0, 0.9999)
+    v = np.clip(v, 0, 0.9999)
+    
+    print(f"UV coordinates calculated: {len(u)} values")
+    return u, v
+
 def create_texture_mesh(vertices, faces, image, u, v):
     """Create a textured mesh using the provided image and UV coordinates"""
     if len(vertices) == 0 or len(faces) == 0:
@@ -305,6 +337,7 @@ def read_config(config_path):
     
     if 'Options' in config:
         settings['show_uv_mapping'] = config['Options'].getboolean('show_uv_mapping', False)
+        settings['uv_direction'] = config['Options'].get('uv_direction', 'xzy')
     
     if 'Params4CR' in config:    
         settings['img_asym_down'] = config['Params4CR'].getboolean('img_asym_down')
@@ -389,7 +422,12 @@ def main():
             return
         
         # Calculate UV coordinates with horizontal flip and vertical mirror
-        u, v = calculate_uv_coordinates(vertices)
+        if settings.get('uv_direction', 'xyz') == 'xyz':
+            print("Calculating UV coordinates with STL X axis as U and Y axis as V")
+            u, v = calculate_uv_coordinates_xyz(vertices)
+        else:
+            print("Calculating UV coordinates with STL X axis as U and Z axis as V")
+            u, v = calculate_uv_coordinates(vertices)
         if len(u) == 0 or len(v) == 0:
             print("Error: Failed to calculate UV coordinates")
             return

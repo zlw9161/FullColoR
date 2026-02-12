@@ -159,9 +159,9 @@ if __name__ == "__main__":
                 input_path='sample.jpg',
                 output_path=output_path,
                 filter_type=filter_type,
-                kernel_size=5,
+                kernel_size=3,
                 sigma=1.0,
-                cutoff_freq=30,
+                cutoff_freq=10,
                 order=2,
                 device='cuda' if torch.cuda.is_available() else 'cpu'
             )

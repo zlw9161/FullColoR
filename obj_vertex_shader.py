@@ -18,7 +18,7 @@ def read_obj(obj_path):
         lines = f.readlines()
         total_lines = len(lines)
         for i, line in enumerate(lines):
-            if i % 1000 == 0 and i > 0:
+            if i % 100000 == 0 and i > 0:
                 print(f"  Processing line {i}/{total_lines}")
             line = line.strip()
             if not line or line.startswith('#'):
@@ -150,7 +150,7 @@ def apply_texture(obj_data, materials, texture_path):
     test_image = Image.new('RGB', (test_image_size, test_image_size), (255, 255, 255))
     
     for i, face in enumerate(obj_data['faces']):
-        if i % 1000 == 0 and i > 0:
+        if i % 100000 == 0 and i > 0:
             print(f"  Processing face {i}/{total_faces}")
             
             # Save test image periodically for debugging
@@ -410,16 +410,16 @@ def main():
         
         obj_data = apply_texture(obj_data, materials, config['texture_path'])
         
-        # Create debug OBJ for testing
-        debug_path = config['output_path'].rsplit('.', 1)[0] + '_debug.obj'
-        create_debug_obj(debug_path)
+        # # Create debug OBJ for testing
+        # debug_path = config['output_path'].rsplit('.', 1)[0] + '_debug.obj'
+        # create_debug_obj(debug_path)
         
         # Write final OBJ with colors or MTL
         write_obj_with_colors(obj_data, config['output_path'], config)
         
         print("\n===== Processing Complete =====")
         print(f"Successfully processed and output to: {config['output_path']}")
-        print(f"Debug OBJ created: {debug_path}")
+        # print(f"Debug OBJ created: {debug_path}")
         
     except Exception as e:
         print(f"\n===== Processing Failed =====")
